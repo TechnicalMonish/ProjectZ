@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 
-export async function POST(req: Request) {
+export async function POST(req) {
     try {
         const body = await req.json();
         const { concept, context } = body;
@@ -29,7 +29,7 @@ export async function POST(req: Request) {
             }
         });
 
-    } catch (_error) {
+    } catch {
         return NextResponse.json({ success: false, error: 'Failed to generate explanation' }, { status: 500 });
     }
 }
