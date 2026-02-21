@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 
-export async function POST(req: Request) {
+export async function POST(req) {
     try {
         const body = await req.json();
         const { userId, action, data } = body;
@@ -23,7 +23,7 @@ export async function POST(req: Request) {
             instant_feedback: feedback
         });
 
-    } catch (_error) {
+    } catch {
         return NextResponse.json({ success: false, error: 'Failed to log interaction' }, { status: 500 });
     }
 }
