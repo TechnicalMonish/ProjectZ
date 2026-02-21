@@ -2,7 +2,7 @@ import React from 'react';
 import Sidebar from './Sidebar';
 import TopNav from './TopNav';
 
-export default function AppShell({ children }: { children: React.ReactNode }) {
+export default function AppShell({ children }) {
     return (
         <div className="flex h-screen bg-slate-50 overflow-hidden font-sans">
             <Sidebar />
